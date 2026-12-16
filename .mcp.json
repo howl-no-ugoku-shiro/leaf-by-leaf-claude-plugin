@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "leaf-by-leaf": {
+      "type": "http",
+      "url": "https://maeil-api.swyang.dev/mcp"
+    }
+  }
+}
