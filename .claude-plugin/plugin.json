@@ -7,7 +7,11 @@
     "name": "Leaf by Leaf",
     "url": "https://maeil.swyang.dev"
   },
-  "homepage": "https://maeil.swyang.dev/en/bot-guide/",
+  "homepage": "https://maeil.swyang.dev",
+  "documentationUrl": "https://maeil.swyang.dev/en/bot-guide/",
+  "supportUrl": "https://maeil.swyang.dev/support/",
+  "termsOfServiceUrl": "https://maeil.swyang.dev/en/terms/",
+  "repository": "https://github.com/howl-no-ugoku-shiro/leaf-by-leaf-claude-plugin",
   "privacyPolicyUrl": "https://maeil.swyang.dev/en/privacy/",
   "license": "MIT",
   "keywords": [
