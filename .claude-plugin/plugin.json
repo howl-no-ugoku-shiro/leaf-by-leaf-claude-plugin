@@ -1,12 +1,12 @@
 {
   "name": "leaf-by-leaf",
   "displayName": "Leaf by Leaf",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "icon": "./.claude-plugin/icon.png",
   "description": "Log today's reading in one sentence, check your streak and shelf, and move an old reading log into Leaf by Leaf, the daily reading habit app.",
   "author": {
     "name": "Leaf by Leaf",
-    "url": "https://maeil.app"
+    "url": "https://maeil.swyang.dev"
   },
   "homepage": "https://maeil.app",
   "documentationUrl": "https://maeil.app/en/bot-guide/",
