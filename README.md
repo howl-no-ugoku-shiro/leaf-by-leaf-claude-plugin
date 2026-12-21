@@ -26,6 +26,6 @@ Only your own account: your reading records (date, book, pages, your sentence an
 
 ## Links
 
-- Connection guide: https://maeil.swyang.dev/en/bot-guide/
-- Privacy policy: https://maeil.swyang.dev/en/privacy/
+- Connection guide: https://maeil.app/en/bot-guide/
+- Privacy policy: https://maeil.app/en/privacy/
 - Support: korteamjurassic@gmail.com

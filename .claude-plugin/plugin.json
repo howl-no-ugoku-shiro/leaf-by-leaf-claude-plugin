@@ -1,19 +1,19 @@
 {
   "name": "leaf-by-leaf",
   "displayName": "Leaf by Leaf",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "icon": "./.claude-plugin/icon.png",
   "description": "Log today's reading in one sentence, check your streak and shelf, and move an old reading log into Leaf by Leaf, the daily reading habit app.",
   "author": {
     "name": "Leaf by Leaf",
-    "url": "https://maeil.swyang.dev"
+    "url": "https://maeil.app"
   },
-  "homepage": "https://maeil.swyang.dev",
-  "documentationUrl": "https://maeil.swyang.dev/en/bot-guide/",
-  "supportUrl": "https://maeil.swyang.dev/support/",
-  "termsOfServiceUrl": "https://maeil.swyang.dev/en/terms/",
+  "homepage": "https://maeil.app",
+  "documentationUrl": "https://maeil.app/en/bot-guide/",
+  "supportUrl": "https://maeil.app/support/",
+  "termsOfServiceUrl": "https://maeil.app/en/terms/",
   "repository": "https://github.com/howl-no-ugoku-shiro/leaf-by-leaf-claude-plugin",
-  "privacyPolicyUrl": "https://maeil.swyang.dev/en/privacy/",
+  "privacyPolicyUrl": "https://maeil.app/en/privacy/",
   "license": "MIT",
   "keywords": [
     "reading",
