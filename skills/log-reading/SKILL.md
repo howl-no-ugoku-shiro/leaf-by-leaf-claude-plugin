@@ -42,4 +42,4 @@ The error text carries a code in square brackets, for example `[page_regression]
 
 ## Connecting
 
-The first time, the connector opens an approval page that shows an 8-character code. The user enters it in the Leaf by Leaf app under Settings → Bot connection → Approve a connection. The code is valid for 30 minutes. The user needs a Leaf by Leaf account, made in the iOS or Android app. Never ask for a password or a key in the conversation.
+The first time, the connector opens a page on maeil.app. The user signs in there with Google or Kakao and presses Allow. A new user gets an account at that step, so the app is not required. A user who signed in to the app with Apple chooses "Approve in the app" on that page and enters the 8-character code in the app under Settings → Bot connection → Approve a connection. The request is valid for 30 minutes. Leave signing in and pressing Allow to the user. Never ask for a password or a key in the conversation.
