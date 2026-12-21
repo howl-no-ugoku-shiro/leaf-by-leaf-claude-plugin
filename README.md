@@ -11,14 +11,16 @@ Leaf by Leaf (매일열장) is a reading habit app for iOS and Android. Each day
 
 ## What is in the plugin
 
-- The Leaf by Leaf connector, a remote MCP server at `https://maeil-api.swyang.dev/mcp`
+- The Leaf by Leaf connector, a remote MCP server at `https://api.maeil.app/mcp`
 - Two skills: `log-reading` for daily records and `import-reading-log` for moving older records in
 
 ## Before you connect
 
-You need a Leaf by Leaf account, made in the app from the App Store or Google Play.
+When you connect, a page on maeil.app opens. Sign in there with Google or Kakao and press Allow. If you are new, this creates your account, so you do not need the app.
 
-When you connect, an approval page shows an 8-character code. Open the app, go to Settings → Bot connection → Approve a connection, and enter the code. It is valid for 30 minutes. You never type a password into Claude, and you can end the connection on the same screen at any time.
+If you signed in to the app with Apple, choose "Approve in the app" on that page. Then open the app, go to Settings → Bot connection → Approve a connection, and enter the 8-character code. The request is valid for 30 minutes.
+
+You never type a password into Claude, and you can end the connection at any time in the app or at https://maeil.app/me/.
 
 ## What the connector can access
 
